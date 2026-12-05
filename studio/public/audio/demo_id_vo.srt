@@ -1,0 +1,8 @@
+1
+00:00:00,110 --> 00:00:02,250
+Gerakan sinematik kelas studio dibuat
+
+2
+00:00:02,250 --> 00:00:03,704
+presisi tanpa kesan kaku
+

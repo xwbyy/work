@@ -1,0 +1,59 @@
+{
+  "voice": "id-ID-ArdiNeural",
+  "words": [
+    {
+      "text": "Gerakan",
+      "startMs": 110.1,
+      "endMs": 470.7,
+      "durationMs": 360.6
+    },
+    {
+      "text": "sinematik",
+      "startMs": 470.7,
+      "endMs": 891.3,
+      "durationMs": 420.7
+    },
+    {
+      "text": "kelas",
+      "startMs": 891.3,
+      "endMs": 1071.6,
+      "durationMs": 180.3
+    },
+    {
+      "text": "studio",
+      "startMs": 1071.6,
+      "endMs": 1660.6,
+      "durationMs": 589.0
+    },
+    {
+      "text": "dibuat",
+      "startMs": 1925.0,
+      "endMs": 2249.5,
+      "durationMs": 324.5
+    },
+    {
+      "text": "presisi",
+      "startMs": 2249.5,
+      "endMs": 2658.2,
+      "durationMs": 408.7
+    },
+    {
+      "text": "tanpa",
+      "startMs": 2658.2,
+      "endMs": 2958.7,
+      "durationMs": 300.5
+    },
+    {
+      "text": "kesan",
+      "startMs": 2958.7,
+      "endMs": 3235.1,
+      "durationMs": 276.4
+    },
+    {
+      "text": "kaku",
+      "startMs": 3235.1,
+      "endMs": 3703.8,
+      "durationMs": 468.8
+    }
+  ]
+}

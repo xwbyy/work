@@ -1,0 +1,15 @@
+# Local runtimes & virtualenvs
+.venv/
+.tools/
+.remotion/
+studio/node_modules/
+studio/.remotion/
+
+# Render outputs & temporary QA files
+out/
+*.mp4
+*.mov
+*.webm
+*_qa.png
+/tmp/
+.DS_Store
